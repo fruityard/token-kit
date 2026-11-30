@@ -4,6 +4,8 @@ One React + TypeScript component library that renders two design systems, **tony
 
 Switching brand or mode swaps the tokens, not the components.
 
+**Live demo:** https://token-kit.vercel.app
+
 ## What's in it
 
 | Path | What it does |
