@@ -1,0 +1,11 @@
+{
+  "//": "Library and demo: browser code, so DOM types only and no Node types. Tests have their own config (tsconfig.test.json).",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "types": []
+  },
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts"]
+}

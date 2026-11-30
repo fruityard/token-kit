@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+.vercel
+.env*
+# internal handover notes, not part of the library
+HANDOVER.md
